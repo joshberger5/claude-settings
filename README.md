@@ -11,6 +11,7 @@ Living version-control for my Claude Code configuration. Every meaningful change
 | `package.json` | Claude config dir type |
 | `hooks/` | Context monitor and statusline renderer |
 | `memory/*/` | Project memory files (rules, feedback, references) |
+| `skills/` | Personal skills (e.g. `resume-bullets`, the rules for writing resume bullets) |
 | `sync.sh` | Script to snapshot current config into this repo and commit |
 
 ## What's NOT tracked
@@ -39,6 +40,7 @@ bash sync.sh
    ```bash
    cp CLAUDE.md settings.json package.json ~/.claude/
    cp hooks/* ~/.claude/hooks/
+   mkdir -p ~/.claude/skills && cp -r skills/* ~/.claude/skills/
    ```
 3. Update absolute paths in `settings.json` to match the new machine's username
 4. Copy memory files to `~/.claude/projects/<project-path>/memory/`
