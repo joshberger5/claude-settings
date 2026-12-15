@@ -22,7 +22,8 @@ Sourcing note: the XYZ formula comes from Google recruiter guidance. Most FDE re
 - FDE-leaning bullets: verb first, same as SWE bullets, with customer or stakeholder context added. Pattern: [Verb] + [what was built or owned] + [stakeholder and constraint] + [measured outcome]. (Aced/Exponent FDE guide uses this order and does not say to lead with the problem.)
 - Use the full XYZ structure on the strongest 3-5 bullets. Sources disagree on whether every bullet needs it (Bock says every accomplishment; Auburn's write-up warns against pasting the formula onto every line). Supporting bullets can be shorter but still lead with a result or clear scope.
 - Each bullet is 1-2 lines. One idea per bullet. (Emory career center: 2 lines is a typical max. TopResume: no more than one to two lines.)
-- Bullet count: guides suggest 3-5 per role, and one ex-Meta recruiter guide says 3 or fewer. Merge or cut the weakest bullets before trimming words.
+- Bullet count: guides suggest 3-5 per role, and one ex-Meta recruiter guide says 3 or fewer. Apply these counts only when the resume lists multiple roles. Merge or cut the weakest bullets before trimming words.
+- Count matters less with only one full-time position. What matters is that every bullet is strong: evaluators average rather than add, so adding mildly favorable information to highly favorable information lowers the overall impression (Weaver, Garcia and Schwarz, "The Presenter's Paradox," Journal of Consumer Research, 2012). Replace a bullet that is clearly weaker than the rest with a stronger one instead of cutting it to hit a number.
 
 ## Content
 - Lead with the outcome, not the activity.
@@ -87,6 +88,7 @@ Primary sources (employers and recognized authorities):
 - OpenAI FDE job postings (Dec 2026), e.g. https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/ and https://openai.com/careers/forward-deployed-engineer-%28fde%29-healthcare-sf/ Bias: recruiting copy that describes the job, not resume advice; aimed at 5+ years of experience.
 - Palantir FDSE postings on jobs.lever.co. Same caveat: they describe the role, not the resume.
 - Anthropic FDE postings on job-boards.greenhouse.io. Aimed at 4+ years of experience.
+- Weaver, Garcia and Schwarz, "The Presenter's Paradox," Journal of Consumer Research 39(3), 2012, pp. 445-460. https://doi.org/10.1086/664497 Bias: peer-reviewed, sells nothing, but its studies used product bundles, fines and gifts, not resumes; no resume-specific test was found.
 
 University career centers (no product to sell, but written mostly for students, not tech):
 - Emory (1-2 lines): https://cpd.emory.edu/resources/creating-impressive-resume-bullets/
